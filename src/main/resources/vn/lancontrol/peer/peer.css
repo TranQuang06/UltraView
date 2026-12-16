@@ -1,0 +1,37 @@
+.root {
+    -fx-font-family: 'Segoe UI';
+    -fx-font-size: 15px;
+    -fx-background-color: #eaf1f4;
+    -fx-text-fill: #14263c;
+}
+.label { -fx-text-fill: #14263c; }
+.heading { -fx-font-weight: bold; -fx-font-size: 30px; }
+.section-title { -fx-font-weight: bold; -fx-font-size: 20px; }
+.hint { -fx-text-fill: #415568; }
+.actions { -fx-background-color: #ffffff; -fx-padding: 24; }
+.button {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #8093a3;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+    -fx-text-fill: #14263c;
+}
+.button:hover { -fx-background-color: #ddebf0; }
+.button.primary { -fx-background-color: #006b64; -fx-border-color: #006b64; -fx-text-fill: white; }
+.button.primary:hover { -fx-background-color: #00534e; }
+.button.stop { -fx-background-color: #9d3833; -fx-border-color: #9d3833; -fx-text-fill: white; }
+.button.stop:hover { -fx-background-color: #7e2b27; }
+.button:focused, .text-field:focused { -fx-border-color: #1846a1; -fx-border-width: 2; }
+.code {
+    -fx-background-color: #c7ebdf;
+    -fx-padding: 8 20;
+    -fx-font-family: Consolas;
+    -fx-font-weight: bold;
+    -fx-font-size: 38px;
+}
+.bar { -fx-background-color: #ffffff; -fx-padding: 12 16; }
+.viewport { -fx-background-color: #14263c; -fx-border-width: 2; -fx-border-color: #14263c; }
+.viewport:focused { -fx-border-color: #55cdbd; }
+.viewport .label { -fx-text-fill: #eaf1f4; }
